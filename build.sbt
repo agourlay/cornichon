@@ -255,7 +255,7 @@ lazy val library =
     object Version {
       val munit = "1.3.7"
       val cats = "2.13.0"
-      val catsEffect = "3.7.1"
+      val catsEffect = "3.7.2"
       val parboiled = "2.5.1"
       val scalaCheck = "1.20.0"
       val sangriaCirce = "1.3.2"
